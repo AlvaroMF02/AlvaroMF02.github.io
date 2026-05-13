@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portafolio · Álvaro Martínez</title>
+    <title>Álvaro Martínez ッ</title>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/index.css">
-    <link rel="icon" href="images/favicon.ico" type="image/png">
+    <link rel="icon" href="images/favicon.png" type="image/png">
     <meta name="description"
         content="Portafolio de proyectos de análisis de datos de Álvaro Martínez: Power BI, Excel, Python, SQL.">
 </head>
@@ -35,8 +35,8 @@
                     <img src="images/yo.jpeg" alt="Foto de Álvaro Martínez" />
                     <figcaption>
                         <div class="nombre">Álvaro Martínez Flores</div>
-                        <div class="rol">Analista de datos · IA & Big Data</div>
-                        <div class="rol">Programador BackEnd</div>
+                        <div class="rol">Data Analyst · Data Science · Machine Learning</div>
+                        <!-- <div class="rol">Programador BackEnd</div> agregar mas cosas de ia y datascience -->
                     </figcaption>
                 </figure>
 
@@ -45,18 +45,17 @@
                         Soy <strong>Álvaro</strong>, analista de datos orientado a transformar datos en
                         información clara para la toma de decisiones dentro de la empresa. Me gusta trabajar con
                         <strong>Python</strong>,
-                        <strong>SQL</strong>, <strong>Power BI</strong> y <strong>Excel</strong>, siempre con un foco en
+                        <strong>SQL</strong> y <strong>Power BI</strong>, siempre con un foco en
                         la
                         limpieza de datos y la visualización de estos.
                     </p>
                     <p>
-                        He trabajado en proyectos personales como <em>StrikeWatch</em> (detección de rayos por todo el
-                        mundo),
-                        <em>AireVis</em> (análisis de la calidad del aire de mi pueblo) y un proyecto de <em>Excel
-                            Analytics</em>(limpieza, analisis y dashboards). Mis mayores intereses son el
-                        <strong>análisis exploratorio</strong>, el
-                        <strong>analisis de los datos</strong> y la creación de <strong>dashboards</strong> que aporten
-                        valor real a la empresa.
+                        He trabajado en proyectos personales como <em>StrikeWatch</em> (detección de rayos en tiempo
+                        real),
+                        <em>AireVis</em> (análisis de calidad del aire), <em>Excel Analytics</em> (dashboards y limpieza
+                        de datos)
+                        y <em>Bank Churn Prediction</em>, un proyecto de análisis predictivo enfocado en detectar
+                        clientes con riesgo de abandono bancario.
                     </p>
                     <a class="btn btnGit" href="files/AlvaroMartinezCV.pdf" download>Descargar CV</a>
                 </div>
@@ -74,34 +73,39 @@
                     <a class="chip chip-ghost" href="mailto:alvaromarflo@gmail.com">alvaromarflo@gmail.com</a>
 
                     <a class="chip" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/varomf">
-                        <img class="logos" src="images/linkdin.png" alt="Logo de linkedin">
+                        <img class="logos" src="images/linkdin.png" alt="Logo de LinkedIn">
                         <div>LinkedIn</div>
                     </a>
                     <a class="chip" target="_blank" rel="noreferrer" href="https://github.com/AlvaroMF02">
-                        <img class="logos" src="images/github.png" alt="Logo de linkedin">
+                        <img class="logos" src="images/github.png" alt="Logo de GitHub">
                         <div>Github</div>
+                    </a>
+                    <a class="chip" target="_blank" rel="noreferrer" href="https://www.kaggle.com/alvaromf02">
+                        <img class="logos" src="images/kaggle-logo.webp" alt="Logo de Kaggle">
+                        <div>Kaggle</div>
                     </a>
                 </div>
 
-                <!-- HABILIDADES -->
+                <!-- HABILIDADES (añadir mas) -->
                 <div class="card skills">
                     <h3>Mis habilidades</h3>
                     <ul class="skills-list">
                         <li>Python</li>
+                        <li>SQL</li>
                         <li>Power BI</li>
                         <li>Excel</li>
-                        <li>SQL</li>
-                        <li>pandas</li>
-                        <li>numpy</li>
-                        <li>matplotlib</li>
-                        <li>Dashboards & Reporting</li>
-                        <li>ETL básico</li>
-                        <li>Web scraping</li>
+                        <li>Pandas</li>
+                        <li>NumPy</li>
+                        <li>Scikit-learn</li>
+                        <li>XGBoost</li>
+                        <li>Machine Learning</li>
+                        <li>Data Cleaning</li>
+                        <li>Data Visualization</li>
+                        <li>ETL</li>
                         <li>MySQL</li>
-                        <li>PHP</li>
-                        <li>Codeigniter</li>
-                        <li>Java</li>
-                        <li>JavaScript</li>
+                        <li>Flask</li>
+                        <li>REST APIs</li>
+                        <li>Git & GitHub</li>
                     </ul>
                 </div>
 
@@ -111,22 +115,40 @@
             <section class="main-col">
                 <div class="card projects-header">
                     <div class="projects-title">
-                        <img src="images/favicon.ico" alt="" aria-hidden="true">
+                        <span class="ascii-logo">(ᓀ ᓀ)</span>
                         <h2 id="Projects">PROYECTOS</h2>
                     </div>
                     <!-- Cambio futuro, poner un filtro a base de las tecnologias usadas -->
                     <div class="projects-tabs">
                         <button class="tab active" type="button" data-filter="all">Todos</button>
+                        <button class="tab" type="button" data-filter="Python">Python</button>
+                        <button class="tab" type="button" data-filter="Machine Learning">Machine Learning</button>
                         <button class="tab" type="button" data-filter="Power BI">Power BI</button>
                         <button class="tab" type="button" data-filter="Excel">Excel</button>
-                        <button class="tab" type="button" data-filter="Python">Python</button>
                     </div>
                 </div>
 
                 <!-- GRID DE TARJETAS -->
                 <div class="projects-grid">
 
-                    <!-- PROYECTO 1 -->
+                    <!-- BANK CHURN -->
+                    <article class="project-card" data-modal="modal-Bank_Churn"
+                        data-category="Python Power BI Machine Learning">
+                        <div class="thumb">
+                            <img src="images/bank-churn-PB-Bussiness-Insights.png" alt="Bank Churn dashboard">
+                        </div>
+                        <div class="p-body">
+                            <h3>Bank Churn Prediction</h3>
+                            <p class="meta">
+                                <span class="badge">Python</span>
+                                <span class="badge">Pandas</span>
+                                <span class="badge">XGBoost</span>
+                                <span class="badge">Machine Learning</span>
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- STRIKEWATCH -->
                     <article class="project-card" data-modal="modal-strikewatch" data-category="Power BI Python MySQL">
                         <div class="thumb">
                             <img src="images/Strikewatch1.png" alt="StrikeWatch dashboard">
@@ -137,11 +159,12 @@
                                 <span class="badge">Power BI</span>
                                 <span class="badge">Python</span>
                                 <span class="badge">MySQL</span>
+                                <span class="badge">Api</span>
                             </p>
                         </div>
                     </article>
 
-                    <!-- PROYECTO 2 -->
+                    <!-- AIREVIS -->
                     <article class="project-card" data-modal="modal-airevis" data-category="Power BI Python">
                         <div class="thumb">
                             <img src="images/airevis1.png" alt="AireVis dashboard">
@@ -151,24 +174,40 @@
                             <p class="meta">
                                 <span class="badge">Power BI</span>
                                 <span class="badge">Python</span>
+                                <span class="badge">Api</span>
                             </p>
                         </div>
                     </article>
 
-                    <!-- PROYECTO 3 -->
+                    <!-- PREDICTCAR -->
+                    <article class="project-card" data-modal="modal-predictcar" data-category="Python Machine Learning">
+                        <div class="thumb">
+                            <img src="images/predictCar-principal.jpg" alt="PredictCar dashboard">
+                        </div>
+                        <div class="p-body">
+                            <h3>PredictCar</h3>
+                            <p class="meta">
+                                <span class="badge">Python</span>
+                                <span class="badge">Flask</span>
+                                <span class="badge">Scikit-learn</span>
+                                <span class="badge">Machine Learning</span>
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- EXCEL -->
                     <article class="project-card" data-modal="modal-excel" data-category="Excel">
                         <div class="thumb">
                             <img src="images/Excel1.png" alt="Excel Analysis">
                         </div>
                         <div class="p-body">
-                            <h3>Excel</h3>
+                            <h3>Retail Dashboard</h3>
                             <p class="meta">
                                 <span class="badge">Excel</span>
                                 <span class="badge">ETL</span>
                             </p>
                         </div>
                     </article>
-
                     <!-- Añade más project-card repitiendo la estructura -->
                 </div>
             </section>
@@ -179,7 +218,15 @@
             <h2>Últimas certificaciones</h2>
             <div class="cert-grid">
                 <div class="cert-card">
-                    <h3>Especialización en IA & BigData</h3>
+                    <h3>Máster en Data Science e IA</h3>
+                    <p><strong>Entidad:</strong> Evolve</p>
+                    <p><strong>Año:</strong> 2026</p>
+                    <p><strong>Nota media:</strong> En proceso</p>
+                    <!-- <a href="#" target="_blank">Ver credencial</a> -->
+                </div>
+
+                <div class="cert-card">
+                    <h3>Máster en IA & BigData</h3>
                     <p><strong>Entidad:</strong> Digitech</p>
                     <p><strong>Año:</strong> 2025</p>
                     <p><strong>Nota media:</strong> 8</p>
@@ -207,6 +254,205 @@
 
 
     <!-- MODALS (ventanas emergentes) -->
+    <!-- BANK CHURN -->
+    <div class="modal" id="modal-Bank_Churn" aria-hidden="true" role="dialog" aria-labelledby="mw-title-4">
+
+        <div class="modal-dialog">
+
+            <button class="modal-close" aria-label="Cerrar">✕</button>
+
+            <h3 id="mw-title-4">
+                Bank Churn Prediction — Predicción de abandono bancario
+            </h3>
+
+            <p>
+                Este proyecto nace con el objetivo de analizar el comportamiento de clientes bancarios y detectar qué
+                usuarios tienen una mayor probabilidad de abandonar el banco.
+                El enfoque principal fue combinar <strong>análisis exploratorio de datos</strong>,
+                <strong>visualización</strong> y <strong>Machine Learning</strong> para convertir datos históricos en
+                información útil para negocio.
+            </p>
+
+            <p>
+                Todo el proceso fue desarrollado en <strong>Python</strong>, utilizando librerías como
+                <strong>Pandas</strong>, <strong>NumPy</strong>, <strong>Matplotlib</strong> y
+                <strong>Scikit-learn</strong>.
+                Además, se probaron distintos modelos predictivos como
+                <strong>Logistic Regression</strong>, <strong>Random Forest</strong> y
+                <strong>XGBoost</strong> para comparar resultados y evaluar cuál se adaptaba mejor al problema.
+            </p>
+
+            <div class="modal-gallery">
+
+                <figure>
+                    <figcaption>
+                        Dashboard de negocio desarrollado en Power BI donde se muestran métricas generales de abandono,
+                        distribución de clientes y patrones relacionados con el churn.
+                        El objetivo era transformar los resultados técnicos en información comprensible y útil para la
+                        toma
+                        de decisiones.
+                    </figcaption>
+
+                    <img src="images/bank-churn-PB-Bussiness-Insights.png" alt="Dashboard de churn bancario en Power BI"
+                        loading="lazy">
+                </figure>
+
+                <figure>
+                    <figcaption>
+                        Durante el análisis exploratorio se estudiaron variables como edad, actividad del cliente,
+                        productos contratados o saldo bancario.
+                        También se utilizaron matrices de correlación para detectar relaciones entre variables y
+                        entender
+                        mejor qué factores podían influir en el abandono.
+                    </figcaption>
+
+                    <img src="images/bank-churn-Pyth-Correl-Matrix.png" alt="Matriz de correlación del dataset bancario"
+                        loading="lazy">
+                </figure>
+
+                <figure>
+                    <figcaption>
+                        Comparativa de modelos de Machine Learning utilizados durante el proyecto.
+                        Se evaluaron distintas métricas como accuracy, precision, recall y matriz de confusión para
+                        medir
+                        el rendimiento de cada modelo y analizar su capacidad de detección de clientes con riesgo de
+                        churn.
+                    </figcaption>
+
+                    <img src="images/bank-churn-PB-ML-Models.png" alt="Comparación de modelos de Machine Learning"
+                        loading="lazy">
+                </figure>
+
+                <figure>
+                    <figcaption>
+                        Análisis de importancia de variables generado por el modelo.
+                        Esta parte fue especialmente útil para interpretar el comportamiento del sistema y entender qué
+                        características tenían más peso en la predicción del abandono bancario.
+                    </figcaption>
+
+                    <img src="images/bank-churn-Pyth-Features-importance.png"
+                        alt="Feature importance del modelo predictivo" loading="lazy">
+                </figure>
+
+            </div>
+
+            <p>
+                Más allá de entrenar modelos, el proyecto estuvo muy enfocado en la parte analítica y de negocio:
+                limpieza de datos, interpretación de resultados y visualización de insights.
+                La idea principal era construir un flujo de trabajo similar al que podría encontrarse en un entorno real
+                de
+                análisis de datos.
+            </p>
+
+            <div class="modal-actions">
+
+                <a class="btn btnGit" href="https://github.com/AlvaroMF02/Proyecto-Master-DataScience-Evolve-AlvaroMartinez" target="_blank" rel="noreferrer">
+                    Ver en Github
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PREDICTCAR -->
+    <div class="modal" id="modal-predictcar" aria-hidden="true" role="dialog" aria-labelledby="mw-title-5">
+
+        <div class="modal-dialog">
+
+            <button class="modal-close" aria-label="Cerrar">✕</button>
+
+            <h3 id="mw-title-5">
+                PredictCar — Predicción de precios de vehículos
+            </h3>
+
+            <p>
+                PredictCar es un proyecto de predicción de precios de coches desarrollado como parte de mi
+                Trabajo de Fin de Máster en Inteligencia Artificial y Big Data.
+                El objetivo principal fue construir una aplicación capaz de estimar el precio de mercado de un vehículo
+                a
+                partir de diferentes características técnicas introducidas por el usuario.
+            </p>
+
+            <p>
+                El proyecto combina análisis de datos, entrenamiento de modelos de Machine Learning y desarrollo web,
+                simulando un flujo completo similar al de una aplicación real orientada a usuario final.
+                Todo el backend fue desarrollado en <strong>Python</strong> utilizando
+                <strong>Flask</strong>, mientras que la interfaz fue construida con
+                <strong>HTML</strong>, <strong>TailwindCSS</strong> y <strong>JavaScript</strong>.
+            </p>
+
+            <div class="modal-gallery">
+
+                <figure>
+                    <figcaption>
+                        Vista principal de la aplicación web.
+                        El usuario puede introducir información como marca, modelo, kilometraje, combustible, tracción,
+                        cilindros o estado del vehículo para generar una predicción automática del precio estimado.
+                    </figcaption>
+
+                    <img src="images/predictCar-principal.jpg" alt="Vista principal de PredictCar" loading="lazy">
+                </figure>
+
+                <figure>
+                    <figcaption>
+                        Resultado generado por el sistema tras realizar la predicción.
+                        El modelo analiza las características proporcionadas y devuelve una estimación basada en datos
+                        históricos del mercado de vehículos.
+                    </figcaption>
+
+                    <img src="images/predictCar-salida.jpg" alt="Resultado de predicción de PredictCar" loading="lazy">
+                </figure>
+
+                <figure>
+                    <figcaption>
+                        Sistema de análisis de sentimiento integrado dentro de la aplicación.
+                        Los comentarios escritos por el usuario son procesados para detectar tono y características
+                        relevantes utilizando librerías de IA y procesamiento de lenguaje natural.
+                    </figcaption>
+
+                    <img src="images/predictCar-detalles.jpg" alt="Sistema de análisis de sentimiento en PredictCar"
+                        loading="lazy">
+                </figure>
+
+            </div>
+
+            <p>
+                Durante el desarrollo se realizaron múltiples pruebas con distintos modelos predictivos como
+                <strong>Decision Tree</strong>, <strong>Random Forest</strong> y
+                <strong>XGBoost</strong>, comparando métricas y resultados para encontrar el modelo con mejor
+                rendimiento.
+                También se trabajó la limpieza del dataset, tratamiento de variables categóricas y análisis de atributos
+                importantes.
+            </p>
+
+            <p>
+                El sistema utiliza un backend en Flask encargado de recibir los datos desde el frontend, procesarlos y
+                devolver la predicción generada por el modelo previamente entrenado.
+                Además, se integraron librerías como <strong>Pandas</strong>,
+                <strong>Scikit-learn</strong>, <strong>Transformers</strong> y
+                <strong>Torch</strong> para distintas fases del proyecto.
+            </p>
+
+            <p>
+                Más allá del modelo predictivo, uno de los objetivos principales fue trabajar una experiencia completa:
+                desde el análisis y entrenamiento de datos hasta la integración final en una aplicación web funcional y
+                visualmente moderna.
+            </p>
+
+            <div class="modal-actions">
+
+                <a class="btn btnGit" href="https://github.com/AlvaroMF02/PredictCar" target="_blank" rel="noreferrer">
+                    Ver en Github
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
     <!-- STRIKEWATCH -->
     <div class="modal" id="modal-strikewatch" aria-hidden="true" role="dialog" aria-labelledby="mw-title-1">
         <div class="modal-dialog">
