@@ -1,792 +1,221 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Álvaro Martínez ッ</title>
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/index.css">
-    <link rel="icon" href="images/favicon.png" type="image/png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Álvaro Martínez Flores · Portfolio</title>
     <meta name="description"
-        content="Portafolio de proyectos de análisis de datos de Álvaro Martínez: Power BI, Excel, Python, SQL.">
+        content="Portfolio de análisis de datos y Business Intelligence de Álvaro Martínez Flores.">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
 </head>
 
-<body id="About">
-    <!-- Header inmovil -->
-    <header id="headerFix" aria-label="Hero">
-        <div class="left">
-            (ᓀ ᓀ)
-        </div>
-        <div class="right">
-            <a href="#About">About</a>
-            <a href="#Experience">Experiencia</a>
-            <a href="#Projects">Projects</a>
-            <a href="#Contact">Contact</a>
+<body>
+    <header class="nav">
+        <div class="nav-inner"><a class="brand" href="#About" aria-label="Inicio">(ᓀ ᓀ)</a>
+            <nav aria-label="Navegación principal"><a href="#About">Sobre mí</a><a href="#Experience">Experiencia</a><a
+                    href="#Projects">Proyectos</a><a href="#Formacion">Formación</a><a href="#Contact">Contacto</a>
+            </nav>
         </div>
     </header>
-
     <main class="container">
-
-        <!-- SOBRE MÍ -->
-        <section class="sobre-mi">
-            <div class="about-grid">
-                <figure class="about-photo">
-                    <img src="images/yo.jpeg" alt="Foto de Álvaro Martínez" />
-                    <figcaption>
-                        <div class="nombre">Álvaro Martínez Flores</div>
-                        <div class="rol">Data Analyst · Business Intelligence · Data Science</div>
-                    </figcaption>
-                </figure>
-
-                <div class="about-card card">
-                    <p>
-                        Soy <strong>Álvaro</strong>, analista de datos centrado en <strong>Business
-                        Intelligence</strong>: transformar datos en información clara para la toma de decisiones. He
-                        desarrollado y modificado dashboards reales en <strong>Power BI</strong>, trabajando con
-                        <strong>Power Query</strong>, <strong>DAX</strong> y fuentes de datos empresariales como
-                        <strong>SAP HANA</strong>, Excel y SharePoint.
-                    </p>
-                    <p>
-                        Además, mantengo conocimientos de <strong>Python</strong>, <strong>SQL</strong>, Data Science
-                        y Machine Learning a través de proyectos personales como <em>StrikeWatch</em> (detección de
-                        rayos en tiempo real), <em>AireVis</em> (análisis de calidad del aire), <em>Excel
-                        Analytics</em> (dashboards y limpieza de datos) y <em>Bank Churn Prediction</em>, un proyecto
-                        de análisis predictivo enfocado en detectar clientes con riesgo de abandono bancario.
-                    </p>
-                    <a class="btn btnGit" href="files/MartinezFlores_Alvaro.pdf" download>Descargar CV</a>
-                </div>
+        <section id="About" class="about">
+            <figure class="portrait"><img src="images/yo.jpeg" alt="Álvaro Martínez Flores"></figure>
+            <div class="card intro">
+                <h1>Álvaro Martínez Flores</h1>
+                <p class="subtitle">Data Analyst · Business Intelligence · Data Science</p>
+                <p>Soy analista de datos centrado en Business Intelligence. Me gusta transformar datos en información
+                    clara y útil para la toma de decisiones, desde la limpieza y el modelado hasta la creación de
+                    dashboards.</p>
+                <p>He trabajado con <strong>Power BI, Power Query, DAX y SAP HANA</strong> en un entorno empresarial y
+                    desarrollo proyectos de análisis con Python, SQL y herramientas de visualización.</p>
+                <div class="actions"><a class="btn primary" href="files/Martinez Flores, Alvaro.pdf" download>↓ Descargar
+                        CV</a><a class="btn" href="https://www.linkedin.com/in/varomf" target="_blank"
+                        rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/AlvaroMF02" target="_blank"
+                        rel="noopener">GitHub</a><a class="btn" href="https://www.kaggle.com/alvaromf02" target="_blank"
+                        rel="noopener">Kaggle</a></div>
             </div>
         </section>
-
-        <!-- EXPERIENCIA PROFESIONAL -->
-        <section class="experience-section">
-            <h2 id="Experience">Experiencia profesional</h2>
-
-            <div class="card experience-card">
+        <section id="Experience" class="section">
+            <h2>Experiencia profesional</h2>
+            <article class="card experience">
                 <div class="exp-head">
-                    <h3>Calconut</h3>
-                    <p class="exp-role">Data Analyst / Business Intelligence · Prácticas</p>
+                    <div class="company-mark" aria-hidden="true">C</div>
+                    <div>
+                        <h3>Calconut</h3>
+                        <p class="subtitle">Data Analyst / Business Intelligence · Prácticas</p>
+                    </div><span class="date">Jun. – Ago. 2026</span>
                 </div>
-
-                <p>
-                    Durante mis prácticas en Calconut he participado en el desarrollo y evolución de soluciones de
-                    <strong>Business Intelligence</strong> para distintas áreas de la empresa, desde la obtención y
-                    transformación de datos hasta la creación, validación e iteración de dashboards en
-                    <strong>Power BI</strong>. He trabajado con información de ventas, compras, proveedores,
-                    logística, tesorería y riesgos, y experiencia del empleado, además de investigar fuentes de
-                    datos, modificar consultas, crear medidas y KPIs, y adaptar los dashboards tras recibir feedback
-                    de los usuarios.
-                </p>
-
-                <div class="exp-flow" aria-label="Flujo de trabajo en los proyectos de Calconut">
-                    <span class="chip-flow">Fuentes de datos</span>
-                    <span class="flow-arrow" aria-hidden="true">→</span>
-                    <span class="chip-flow">Extracción / consultas</span>
-                    <span class="flow-arrow" aria-hidden="true">→</span>
-                    <span class="chip-flow">Power Query</span>
-                    <span class="flow-arrow" aria-hidden="true">→</span>
-                    <span class="chip-flow">Modelado / DAX</span>
-                    <span class="flow-arrow" aria-hidden="true">→</span>
-                    <span class="chip-flow">Power BI</span>
-                    <span class="flow-arrow" aria-hidden="true">→</span>
-                    <span class="chip-flow">Validación con usuarios</span>
-                </div>
-
-                <p class="meta exp-stack">
-                    <span class="badge badge-main">Power BI</span>
-                    <span class="badge badge-main">Power Query</span>
-                    <span class="badge badge-main">DAX</span>
-                    <span class="badge badge-main">SAP HANA</span>
-                    <span class="badge">Excel</span>
-                    <span class="badge">SharePoint</span>
-                    <span class="badge">DBeaver</span>
-                    <span class="badge">Microsoft Forms</span>
-                    <span class="badge">Jira</span>
-                </p>
-
-                <!-- PROYECTOS DESTACADOS -->
-                <div class="exp-highlights">
-                    <div class="exp-highlight">
-                        <h4>Viaje del Empleado</h4>
-                        <p class="exp-source">Microsoft Forms → SharePoint → Excel → Power Query → Power BI</p>
-                        <p>
-                            Transformación y limpieza del dataset, creación de categorías y dimensiones, y
-                            construcción del modelo analítico. Incluye distintas vistas para empleados, responsables
-                            y departamentos, con análisis de evolución y varias iteraciones tras reuniones con los
-                            usuarios.
-                        </p>
-                        <!-- TODO: añadir captura anonimizada en images/calconut-viaje-empleado.png 
-                         <img  src="images/Calconut/ViajeEmpleado_1.png" alt="Graficas de Power Bi">
-                         <img  src="images/Calconut/ViajeEmpleado_2.png" alt="Graficas de Power Bi">
-                         <img  src="images/Calconut/ViajeEmpleado_3.png" alt="Graficas de Power Bi">-->
+                <p>Participé en el desarrollo y evolución de soluciones de Business Intelligence para ventas, compras,
+                    proveedores, logística, tesorería, riesgos y experiencia del empleado. Trabajé desde la obtención y
+                    transformación de datos hasta el modelado, la creación de medidas y KPIs y la validación de
+                    dashboards con sus usuarios.</p>
+                <div class="flow" aria-label="Flujo de trabajo"><span>Fuentes de datos</span><b>→</b><span>Extracción /
+                        consultas</span><b>→</b><span>Power Query</span><b>→</b><span>Modelado / DAX</span><b>→</b><span
+                        class="flow-main">Power BI</span><b>→</b><span>Validación con usuarios</span></div>
+                <div class="tags"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>SAP
+                        HANA</span><span>Excel</span><span>SharePoint</span><span>DBeaver</span><span>Microsoft
+                        Forms</span><span>Jira</span></div>
+                <div class="experience-grid" id="experienceGallery" hidden><button class="gallery-card" type="button"
+                        data-open="compras"><img src="images/Calconut/Compras-KG_3.png"
+                            alt="Vista de análisis de compras con información ocultada" loading="lazy"><span
+                            class="gallery-body"><strong>Compras y proveedores</strong><small>Paneles de seguimiento
+                                comercial</small><span class="detail-link">Ver galería →</span></span></button><button
+                        class="gallery-card" type="button" data-open="proveedor"><img
+                            src="images/Calconut/Compras-KG_4.png" alt="Perfil de proveedor con información ocultada"
+                            loading="lazy"><span class="gallery-body"><strong>Perfil de
+                                proveedor</strong><small>Indicadores de calidad y cumplimiento</small><span
+                                class="detail-link">Ver proyecto →</span></span></button><button class="gallery-card"
+                        type="button" data-open="empleado"><img src="images/Calconut/ViajeEmpleado_3.png"
+                            alt="Dashboard de experiencia del empleado con información ocultada" loading="lazy"><span
+                            class="gallery-body"><strong>Viaje del empleado</strong><small>People Analytics</small><span
+                                class="detail-link">Ver galería →</span></span></button></div>
+                <p class="privacy" id="privacyNote" hidden>Las capturas corresponden a dashboards desarrollados durante
+                    mis prácticas. Se aplicó un tratamiento mediante IA para modificar textos y datos, seguido de una
+                    ocultación manual de información sensible. Las cifras visibles no deben interpretarse como
+                    resultados de la empresa.</p>
+                <details class="other-work">
+                    <summary>Otros trabajos realizados</summary>
+                    <div class="other-grid">
+                        <div><strong>Ventas 2.0</strong>
+                            <p>Seguimiento de Budget, Forecast y Real, análisis por producto y validación de
+                                discrepancias.</p>
+                        </div>
+                        <div><strong>Control de riesgos</strong>
+                            <p>Adaptación de un BI existente mediante medidas DAX para facilitar la consulta de
+                                expedientes.</p>
+                        </div>
+                        <div><strong>Operaciones y logística</strong>
+                            <p>Seguimiento de cargas, embarques, entregas, remesas y temperaturas.</p>
+                        </div>
+                        <div><strong>Compras y contratos</strong>
+                            <p>Seguimiento de firmas de contratos, análisis histórico por producto y mapa de
+                                proveedores.</p>
+                        </div>
                     </div>
-
-                    <div class="exp-highlight">
-                        <h4>Perfil de Proveedor</h4>
-                        <p>
-                            Dashboard de análisis de proveedores con información de fortaleza, homologación, GFSI,
-                            calidad, incidencias, compras, países, contratos, métodos de pago y productos. Tras una
-                            primera versión, se reorganizó el dashboard a partir del feedback recibido para
-                            conseguir una consulta más compacta.
-                        </p>
-                        <!-- TODO: añadir captura anonimizada en images/calconut-perfil-proveedor.png  
-                         <img  src="images/Calconut/Compras-KG_1.png" alt="Graficas de Power Bi">
-                         <img  src="images/Calconut/Compras-KG_2.png" alt="Graficas de Power Bi">
-                         <img  src="images/Calconut/Compras-KG_3.png" alt="Graficas de Power Bi">
-                         <img  src="images/Calconut/Compras-KG_4.png" alt="Graficas de Power Bi">
-                         <img  src="images/Calconut/Compras-KG_5.png" alt="Graficas de Power Bi">-->
-                    </div>
-
-                    <div class="exp-highlight">
-                        <h4>Ventas 2.0</h4>
-                        <p>
-                            Seguimiento mensual de Budget, Forecast y Real (año anterior y actual), con KPIs,
-                            filtros, análisis por producto y validación de discrepancias entre datos procedentes de
-                            distintas fuentes.
-                        </p>
-                        <!-- TODO: añadir captura anonimizada en images/calconut-ventas.png -->
-                    </div>
-
-                    <div class="exp-highlight">
-                        <h4>Control de Riesgos</h4>
-                        <p>
-                            Modificación de un BI existente para facilitar el acceso a información de expedientes,
-                            incluyendo la creación de varias medidas DAX combinadas para mostrar directamente datos
-                            que antes requerían cálculos adicionales.
-                        </p>
-                        <!-- TODO: añadir captura anonimizada en images/calconut-riesgos.png -->
-                    </div>
-                </div>
-
-                <p class="exp-note">Capturas recreadas con datos anonimizados.</p>
-
-                <!-- OTROS TRABAJOS -->
-                <div class="exp-secondary">
-                    <h4>Otros trabajos</h4>
-                    <ul class="exp-secondary-list">
-                        <li>Power BI Comprador</li>
-                        <li>Mapa de proveedores</li>
-                        <li>Seguimiento de firmas de contratos</li>
-                        <li>BI de entregas y remesas</li>
-                        <li>Registro de temperaturas conectado con SAP HANA</li>
-                        <li>Análisis histórico por producto</li>
-                        <li>Sparklines en Power BI</li>
-                        <li>Dashboard operativo de cargas y embarques</li>
-                    </ul>
-                </div>
-            </div>
+                </details>
+            </article>
         </section>
-
-        <!-- LAYOUT DOS COLUMNAS -->
-        <section class="grid-2col">
-            <!-- COLUMNA IZQUIERDA -->
+        <div class="layout">
             <aside class="sidebar">
-
-                <!-- CONTÁCTAME -->
-                <div class="card contact">
-                    <h3 id="Contact">Contáctame</h3>
-                    <a class="chip chip-ghost" href="mailto:alvaromarflo@gmail.com">alvaromarflo@gmail.com</a>
-
-                    <a class="chip" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/varomf">
-                        <img class="logos" src="images/linkdin.png" alt="Logo de LinkedIn">
-                        <div>LinkedIn</div>
-                    </a>
-                    <a class="chip" target="_blank" rel="noreferrer" href="https://github.com/AlvaroMF02">
-                        <img class="logos" src="images/github.png" alt="Logo de GitHub">
-                        <div>Github</div>
-                    </a>
-                    <a class="chip" target="_blank" rel="noreferrer" href="https://www.kaggle.com/alvaromf02">
-                        <img class="logos" src="images/kaggle-logo.webp" alt="Logo de Kaggle">
-                        <div>Kaggle</div>
-                    </a>
-                </div>
-
-                <!-- HABILIDADES (añadir mas) -->
-                <div class="card skills">
-                    <h3>Mis habilidades</h3>
-                    <ul class="skills-list">
-                        <li>Python</li>
-                        <li>SQL</li>
-                        <li>Power BI</li>
-                        <li>Power Query</li>
-                        <li>DAX</li>
-                        <li>SAP HANA</li>
-                        <li>Excel</li>
-                        <li>SharePoint</li>
-                        <li>DBeaver</li>
-                        <li>Pandas</li>
-                        <li>NumPy</li>
-                        <li>Scikit-learn</li>
-                        <li>XGBoost</li>
-                        <li>Machine Learning</li>
-                        <li>Data Cleaning</li>
-                        <li>Data Visualization</li>
-                        <li>ETL</li>
-                        <li>MySQL</li>
-                        <li>Flask</li>
-                        <li>REST APIs</li>
-                        <li>Git & GitHub</li>
-                    </ul>
-                </div>
-
+                <section class="card skills">
+                    <h2>Mis habilidades</h2>
+                    <h3>Business Intelligence</h3>
+                    <div class="tags"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Excel</span>
+                    </div>
+                    <h3>Fuentes de datos y herramientas empresariales</h3>
+                    <div class="tags"><span>SAP HANA</span><span>SharePoint</span><span>Microsoft Forms</span></div>
+                    <h3>Datos y programación</h3>
+                    <div class="tags">
+                        <span>Python</span><span>SQL</span><span>MySQL</span><span>Pandas</span><span>NumPy</span><span>ETL</span><span>REST
+                            APIs</span></div>
+                    <h3>Data Science y visualización</h3>
+                    <div class="tags">
+                        <span>Scikit-learn</span><span>XGBoost</span><span>Streamlit</span><span>Plotly</span><span>Machine
+                            Learning</span></div>
+                    <h3>Herramientas</h3>
+                    <div class="tags"><span>Git &amp;
+                            GitHub</span><span>Jupyter</span><span>DBeaver</span><span>Flask</span></div>
+                </section>
+                <section id="Contact" class="card contact">
+                    <h2>Contacto</h2><a href="mailto:alvaromarflo@gmail.com">Email</a><a
+                        href="https://www.linkedin.com/in/varomf" target="_blank" rel="noopener">LinkedIn ↗</a><a
+                        href="https://github.com/AlvaroMF02" target="_blank" rel="noopener">GitHub ↗</a>
+                </section>
             </aside>
-
-            <!-- COLUMNA DERECHA: PROYECTOS -->
-            <section class="main-col">
-                <div class="card projects-header">
-                    <div class="projects-title">
-                        <span class="ascii-logo">(ᓀ ᓀ)</span>
-                        <h2 id="Projects">PROYECTOS</h2>
-                    </div>
-                    <!-- Cambio futuro, poner un filtro a base de las tecnologias usadas -->
-                    <div class="projects-tabs">
-                        <button class="tab active" type="button" data-filter="all">Todos</button>
-                        <button class="tab" type="button" data-filter="Python">Python</button>
-                        <button class="tab" type="button" data-filter="Machine Learning">Machine Learning</button>
-                        <button class="tab" type="button" data-filter="Power BI">Power BI</button>
-                        <button class="tab" type="button" data-filter="Excel">Excel</button>
-                    </div>
+            <section id="Projects" class="projects">
+                <div class="projects-heading">
+                    <h2>Proyectos</h2>
+                    <div class="filters" aria-label="Filtrar proyectos"><button class="filter active" data-filter="all"
+                            aria-pressed="true">Todos</button><button class="filter" data-filter="Python"
+                            aria-pressed="false">Python</button><button class="filter" data-filter="Power BI"
+                            aria-pressed="false">Power BI</button><button class="filter" data-filter="SQL"
+                            aria-pressed="false">SQL</button><button class="filter" data-filter="Machine Learning"
+                            aria-pressed="false">ML</button><button class="filter" data-filter="Streamlit"
+                            aria-pressed="false">Streamlit</button><button class="filter" data-filter="Excel"
+                            aria-pressed="false">Excel</button></div>
                 </div>
-
-                <!-- GRID DE TARJETAS -->
-                <div class="projects-grid">
-
-                    <!-- BANK CHURN -->
-                    <article class="project-card" data-modal="modal-Bank_Churn"
-                        data-category="Python Power BI Machine Learning">
-                        <div class="thumb">
-                            <img src="images/bank-churn-PB-Bussiness-Insights.png" alt="Bank Churn dashboard">
-                        </div>
-                        <div class="p-body">
-                            <h3>Bank Churn Prediction</h3>
-                            <p class="meta">
-                                <span class="badge">Python</span>
-                                <span class="badge">Pandas</span>
-                                <span class="badge">XGBoost</span>
-                                <span class="badge">Machine Learning</span>
-                            </p>
-                        </div>
-                    </article>
-
-                    <!-- STRIKEWATCH -->
-                    <article class="project-card" data-modal="modal-strikewatch" data-category="Power BI Python MySQL">
-                        <div class="thumb">
-                            <img src="images/Strikewatch1.png" alt="StrikeWatch dashboard">
-                        </div>
-                        <div class="p-body">
-                            <h3>StrikeWatch</h3>
-                            <p class="meta">
-                                <span class="badge">Power BI</span>
-                                <span class="badge">Python</span>
-                                <span class="badge">MySQL</span>
-                                <span class="badge">Api</span>
-                            </p>
-                        </div>
-                    </article>
-
-                    <!-- AIREVIS -->
-                    <article class="project-card" data-modal="modal-airevis" data-category="Power BI Python">
-                        <div class="thumb">
-                            <img src="images/airevis1.png" alt="AireVis dashboard">
-                        </div>
-                        <div class="p-body">
-                            <h3>AireVis</h3>
-                            <p class="meta">
-                                <span class="badge">Power BI</span>
-                                <span class="badge">Python</span>
-                                <span class="badge">Api</span>
-                            </p>
-                        </div>
-                    </article>
-
-                    <!-- PREDICTCAR -->
-                    <article class="project-card" data-modal="modal-predictcar" data-category="Python Machine Learning">
-                        <div class="thumb">
-                            <img src="images/predictCar-principal.jpg" alt="PredictCar dashboard">
-                        </div>
-                        <div class="p-body">
-                            <h3>PredictCar</h3>
-                            <p class="meta">
-                                <span class="badge">Python</span>
-                                <span class="badge">Flask</span>
-                                <span class="badge">Scikit-learn</span>
-                                <span class="badge">Machine Learning</span>
-                            </p>
-                        </div>
-                    </article>
-
-                    <!-- EXCEL -->
-                    <article class="project-card" data-modal="modal-excel" data-category="Excel">
-                        <div class="thumb">
-                            <img src="images/Excel1.png" alt="Excel Analysis">
-                        </div>
-                        <div class="p-body">
-                            <h3>Retail Dashboard</h3>
-                            <p class="meta">
-                                <span class="badge">Excel</span>
-                                <span class="badge">ETL</span>
-                            </p>
-                        </div>
-                    </article>
-                    <!-- Añade más project-card repitiendo la estructura -->
-                </div>
+                <article class="card featured project" data-categories="Python|Streamlit|Machine Learning"><button
+                        class="featured-image" data-open="equimap" aria-label="Ver detalles de EquiMap"><img
+                            src="images/EquiMap/inicio.png" alt="Pantalla inicial de EquiMap" loading="lazy"></button>
+                    <div class="featured-content"><span class="eyebrow">Proyecto destacado · TFM 2026</span>
+                        <h3>EquiMap</h3>
+                        <p>Observatorio interactivo de los hechos de odio registrados en España relacionados con la
+                            orientación sexual y la identidad de género.</p>
+                        <div class="facts"><span>2014–2025</span><span>18 CSV procesados</span><span>Raw → Silver →
+                                Gold</span></div>
+                        <div class="tags">
+                            <span>Python</span><span>Streamlit</span><span>Plotly</span><span>Scikit-learn</span></div>
+                        <div class="actions"><button class="btn primary" data-open="equimap">Ver proyecto</button><a
+                                class="btn" href="https://github.com/AlvaroMF02/Equimap" target="_blank"
+                                rel="noopener">GitHub ↗</a></div>
+                    </div>
+                </article>
+                <div class="project-grid" id="projectGrid"></div>
             </section>
-        </section>
-
-        <!-- CERTIFICACIONES / RECONOCIMIENTOS -->
-        <section id="certificaciones">
+        </div>
+        <section id="Formacion" class="section education">
             <h2>Formación</h2>
-            <div class="cert-grid">
-                <div class="cert-card">
+            <div class="education-grid">
+                <article class="card education-card"><span class="education-year">2026</span>
                     <h3>Máster en Data Science e IA</h3>
-                    <p><strong>Entidad:</strong> Evolve</p>
-                    <p><strong>Año:</strong> 2026</p>
-                    <p><strong>Estado:</strong> En curso</p>
-                    <!-- <a href="#" target="_blank">Ver credencial</a> -->
-                </div>
-
-                <div class="cert-card">
-                    <h3>Máster en IA & BigData</h3>
-                    <p><strong>Entidad:</strong> Digitech</p>
-                    <p><strong>Año:</strong> 2025</p>
-                    <p><strong>Nota media:</strong> 8</p>
-                    <!-- <a href="#" target="_blank">Ver credencial</a> -->
-                </div>
-
-                <div class="cert-card">
-                    <h3>Grado superior en Desarrollo de Aplicaciones Web</h3>
-                    <p><strong>Entidad:</strong> IES Mar del Alborán</p>
-                    <p><strong>Año:</strong> 2024</p>
-                    <p><strong>Nota media:</strong> 7</p>
-                    <!-- <a href="#" target="_blank">Ver credencial</a> -->
-                </div>
+                    <p>Evolve</p>
+                    <p class="education-meta">TFM finalizado</p>
+                </article>
+                <article class="card education-card"><span class="education-year">2025</span>
+                    <h3>Máster en IA &amp; Big Data</h3>
+                    <p>Digitech</p>
+                    <p class="education-meta">Nota media: 8</p>
+                </article>
+                <article class="card education-card"><span class="education-year">2024</span>
+                    <h3>Grado Superior en Desarrollo de Aplicaciones Web</h3>
+                    <p>IES Mar del Alborán</p>
+                    <p class="education-meta">Nota media: 8</p>
+                </article>
             </div>
         </section>
-
-
     </main>
-    <footer id="footerFix" aria-label="Footer">
-        <div class="mid">
-            <a href="https://www.linkedin.com/in/varomf">LinkedIn</a>
-            <a href="https://github.com/AlvaroMF02">GitHub</a>
-        </div>
+    <footer><span class="brand">(ᓀ ᓀ)</span><span>Álvaro Martínez Flores · Data Analyst Portfolio</span>
+        <div class="footer-links"><a href="https://www.linkedin.com/in/varomf" target="_blank"
+                rel="noopener">LinkedIn</a><a href="https://github.com/AlvaroMF02" target="_blank"
+                rel="noopener">GitHub</a></div>
     </footer>
-
-
-    <!-- MODALS (ventanas emergentes) -->
-    <!-- BANK CHURN -->
-    <div class="modal" id="modal-Bank_Churn" aria-hidden="true" role="dialog" aria-labelledby="mw-title-4">
-
-        <div class="modal-dialog">
-
-            <button class="modal-close" aria-label="Cerrar">✕</button>
-
-            <h3 id="mw-title-4">
-                Bank Churn Prediction — Predicción de abandono bancario
-            </h3>
-
-            <p>
-                Este proyecto nace con el objetivo de analizar el comportamiento de clientes bancarios y detectar qué
-                usuarios tienen una mayor probabilidad de abandonar el banco.
-                El enfoque principal fue combinar <strong>análisis exploratorio de datos</strong>,
-                <strong>visualización</strong> y <strong>Machine Learning</strong> para convertir datos históricos en
-                información útil para negocio.
-            </p>
-
-            <p>
-                Todo el proceso fue desarrollado en <strong>Python</strong>, utilizando librerías como
-                <strong>Pandas</strong>, <strong>NumPy</strong>, <strong>Matplotlib</strong> y
-                <strong>Scikit-learn</strong>.
-                Además, se probaron distintos modelos predictivos como
-                <strong>Logistic Regression</strong>, <strong>Random Forest</strong> y
-                <strong>XGBoost</strong> para comparar resultados y evaluar cuál se adaptaba mejor al problema.
-            </p>
-
-            <div class="modal-gallery">
-
-                <figure>
-                    <figcaption>
-                        Dashboard de negocio desarrollado en Power BI donde se muestran métricas generales de abandono,
-                        distribución de clientes y patrones relacionados con el churn.
-                        El objetivo era transformar los resultados técnicos en información comprensible y útil para la
-                        toma
-                        de decisiones.
-                    </figcaption>
-
-                    <img src="images/bank-churn-PB-Bussiness-Insights.png" alt="Dashboard de churn bancario en Power BI"
-                        loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Durante el análisis exploratorio se estudiaron variables como edad, actividad del cliente,
-                        productos contratados o saldo bancario.
-                        También se utilizaron matrices de correlación para detectar relaciones entre variables y
-                        entender
-                        mejor qué factores podían influir en el abandono.
-                    </figcaption>
-
-                    <img src="images/bank-churn-Pyth-Correl-Matrix.png" alt="Matriz de correlación del dataset bancario"
-                        loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Comparativa de modelos de Machine Learning utilizados durante el proyecto.
-                        Se evaluaron distintas métricas como accuracy, precision, recall y matriz de confusión para
-                        medir
-                        el rendimiento de cada modelo y analizar su capacidad de detección de clientes con riesgo de
-                        churn.
-                    </figcaption>
-
-                    <img src="images/bank-churn-PB-ML-Models.png" alt="Comparación de modelos de Machine Learning"
-                        loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Análisis de importancia de variables generado por el modelo.
-                        Esta parte fue especialmente útil para interpretar el comportamiento del sistema y entender qué
-                        características tenían más peso en la predicción del abandono bancario.
-                    </figcaption>
-
-                    <img src="images/bank-churn-Pyth-Features-importance.png"
-                        alt="Feature importance del modelo predictivo" loading="lazy">
-                </figure>
-
-            </div>
-
-            <p>
-                Más allá de entrenar modelos, el proyecto estuvo muy enfocado en la parte analítica y de negocio:
-                limpieza de datos, interpretación de resultados y visualización de insights.
-                La idea principal era construir un flujo de trabajo similar al que podría encontrarse en un entorno real
-                de
-                análisis de datos.
-            </p>
-
-            <div class="modal-actions">
-
-                <a class="btn btnGit" href="https://github.com/AlvaroMF02/Proyecto-Master-DataScience-Evolve-AlvaroMartinez" target="_blank" rel="noreferrer">
-                    Ver en Github
-                </a>
-
-            </div>
-
+    <dialog id="detailDialog" aria-labelledby="dialogTitle">
+        <div class="dialog-inner"><button class="close" type="button" aria-label="Cerrar">×</button>
+            <h2 id="dialogTitle"></h2>
+            <div id="dialogBody"></div>
         </div>
-
-    </div>
-
-    <!-- PREDICTCAR -->
-    <div class="modal" id="modal-predictcar" aria-hidden="true" role="dialog" aria-labelledby="mw-title-5">
-
-        <div class="modal-dialog">
-
-            <button class="modal-close" aria-label="Cerrar">✕</button>
-
-            <h3 id="mw-title-5">
-                PredictCar — Predicción de precios de vehículos
-            </h3>
-
-            <p>
-                PredictCar es un proyecto de predicción de precios de coches desarrollado como parte de mi
-                Trabajo de Fin de Máster en Inteligencia Artificial y Big Data.
-                El objetivo principal fue construir una aplicación capaz de estimar el precio de mercado de un vehículo
-                a
-                partir de diferentes características técnicas introducidas por el usuario.
-            </p>
-
-            <p>
-                El proyecto combina análisis de datos, entrenamiento de modelos de Machine Learning y desarrollo web,
-                simulando un flujo completo similar al de una aplicación real orientada a usuario final.
-                Todo el backend fue desarrollado en <strong>Python</strong> utilizando
-                <strong>Flask</strong>, mientras que la interfaz fue construida con
-                <strong>HTML</strong>, <strong>TailwindCSS</strong> y <strong>JavaScript</strong>.
-            </p>
-
-            <div class="modal-gallery">
-
-                <figure>
-                    <figcaption>
-                        Vista principal de la aplicación web.
-                        El usuario puede introducir información como marca, modelo, kilometraje, combustible, tracción,
-                        cilindros o estado del vehículo para generar una predicción automática del precio estimado.
-                    </figcaption>
-
-                    <img src="images/predictCar-principal.jpg" alt="Vista principal de PredictCar" loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Resultado generado por el sistema tras realizar la predicción.
-                        El modelo analiza las características proporcionadas y devuelve una estimación basada en datos
-                        históricos del mercado de vehículos.
-                    </figcaption>
-
-                    <img src="images/predictCar-salida.jpg" alt="Resultado de predicción de PredictCar" loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Sistema de análisis de sentimiento integrado dentro de la aplicación.
-                        Los comentarios escritos por el usuario son procesados para detectar tono y características
-                        relevantes utilizando librerías de IA y procesamiento de lenguaje natural.
-                    </figcaption>
-
-                    <img src="images/predictCar-detalles.jpg" alt="Sistema de análisis de sentimiento en PredictCar"
-                        loading="lazy">
-                </figure>
-
-            </div>
-
-            <p>
-                Durante el desarrollo se realizaron múltiples pruebas con distintos modelos predictivos como
-                <strong>Decision Tree</strong>, <strong>Random Forest</strong> y
-                <strong>XGBoost</strong>, comparando métricas y resultados para encontrar el modelo con mejor
-                rendimiento.
-                También se trabajó la limpieza del dataset, tratamiento de variables categóricas y análisis de atributos
-                importantes.
-            </p>
-
-            <p>
-                El sistema utiliza un backend en Flask encargado de recibir los datos desde el frontend, procesarlos y
-                devolver la predicción generada por el modelo previamente entrenado.
-                Además, se integraron librerías como <strong>Pandas</strong>,
-                <strong>Scikit-learn</strong>, <strong>Transformers</strong> y
-                <strong>Torch</strong> para distintas fases del proyecto.
-            </p>
-
-            <p>
-                Más allá del modelo predictivo, uno de los objetivos principales fue trabajar una experiencia completa:
-                desde el análisis y entrenamiento de datos hasta la integración final en una aplicación web funcional y
-                visualmente moderna.
-            </p>
-
-            <div class="modal-actions">
-
-                <a class="btn btnGit" href="https://github.com/AlvaroMF02/PredictCar" target="_blank" rel="noreferrer">
-                    Ver en Github
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- STRIKEWATCH -->
-    <div class="modal" id="modal-strikewatch" aria-hidden="true" role="dialog" aria-labelledby="mw-title-1">
-        <div class="modal-dialog">
-            <button class="modal-close" aria-label="Cerrar">✕</button>
-            <h3 id="mw-title-1">StrikeWatch — Rayos en tiempo real</h3>
-            <p>
-                Hecho la mayoría en <strong>Python</strong> (asyncio + websockets) conectado a un WebSocket público,
-                después de una
-                limpieza de los datos
-                se usó <strong>MySQL</strong> para ir añadiendolos a un server privado, el modelado y la visualización
-                se hizo con <strong>Power BI</strong>.
-                Es un proyecto personal que sigue en evolución, con margen de mejora en el apartado visual del
-                dashboard.
-            </p>
-            <div class="modal-gallery">
-                <figure>
-                    <figcaption>
-                        Vista principal del dashboard. Con las cifras de los ultimos rayos que hayan caido y dos mapas,
-                        el
-                        principal muestra la caida de los rayos,
-                        mientras que le secundario muestra las estaciones que han detectado los rayos
-                        <img src="images/Strikewatch1.png" alt="Captura 1 StrikeWatch" loading="lazy">
-                    </figcaption>
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Al pulsar un rayo en la tabla nos muestra todos los rayos que han caido en esa zona (Durici, 9
-                        rayos) y las estaciones que han recogido esos datos
-                    </figcaption>
-                    <img src="images/Strikewatch2.png" alt="Captura 1 StrikeWatch" loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Al pulsar en un rayo en concrteto dentro del mapa principal, la tabla nos muestra ese rayo y el
-                        mapa
-                        secundario las estaciones que han recogido sus datos.
-                        Normalmente suele haber entre 3 y 10 estaciones que recogen los rayos pero solo se pusieron 5
-                        para
-                        mejorar el programa y evitar la lentitud
-                    </figcaption>
-                    <img src="images/Strikewatch3.png" alt="Captura 1 StrikeWatch" loading="lazy">
-                </figure>
-
-
-            </div>
-            <div class="modal-actions">
-                <a class="btn btnGit" href="https://github.com/AlvaroMF02/StrikeWatch" target="_blank"
-                    rel="noreferrer">Ver en Github</a>
-                <a class="btn ghost" href="files/strikewatch.pbix" download>Descargar archivo</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- AIREVIS -->
-    <div class="modal" id="modal-airevis" aria-hidden="true" role="dialog" aria-labelledby="mw-title-2">
-        <div class="modal-dialog">
-            <button class="modal-close" aria-label="Cerrar">✕</button>
-            <h3 id="mw-title-2">AireVis — Contaminación y polen (VVA 2024)</h3>
-            <p>
-                Los datos fueron sacados de la API de CAMS/ECMWF, teniendo que hacer dos peticiones ya que la web no
-                soportaba descargas tan grandes.
-                La limpieza de los datos se hizo mayormente con <strong>pandas</strong> y la visualización en
-                <strong>Power BI</strong>.
-            </p>
-            <div class="modal-gallery">
-                <figure>
-                    <figcaption>
-                        Vista principal del dashboard. En la parte de la izquierda podemos encontrar 4 filtros con los
-                        contaminantes mas importantes y el polen, con ellos
-                        se podrá filtrar por cantidad (con un botón para borrar los filtros). Por parte de las graficas
-                        tenemos una tabla con los promedios de los contaminantes por mes,
-                        una gráfica de columnas agrupadas para que los datos sean mas sencillos de ver, y por último una
-                        gráfica de donut donde se pueden ver los mayores contaminantes.
-                        También hay un filtro por meses
-                    </figcaption>
-                    <img src="images/airevis1.png" alt="Vista principal del dashboard de contaminación y polen"
-                        loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Filtrado por el mes de marzo
-                    </figcaption>
-                    <img src="images/airevis2.png" alt="Selección de un mes en el dashboard" loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Filtrado por el polen de los olivos, se puede ver que los meses abril y mayo es donde se
-                        encuentra la mayor cantidad de polen
-                    </figcaption>
-                    <img src="images/airevis3.png" alt="Selección de un mes en el dashboard" loading="lazy">
-                </figure>
-
-            </div>
-            <div class="modal-actions">
-                <a class="btn btnGit" href="https://github.com/AlvaroMF02/AireVis-VVA" target="_blank"
-                    rel="noreferrer">Ver en Github</a>
-                <a class="btn ghost" href="files/airevis.pbix" download>Descargar archivo</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- EXCEL -->
-    <div class="modal" id="modal-excel" aria-hidden="true" role="dialog" aria-labelledby="mw-title-3">
-        <div class="modal-dialog">
-            <button class="modal-close" aria-label="Cerrar">✕</button>
-            <h3 id="mw-title-3">Excel Analytics — datos de empresas millonarias</h3>
-            <p>
-                Proyecto de análisis de datos en <strong>Excel</strong> centrado en construir un dashboard de ventas
-                a partir de un dataset ya relativamente limpio. El trabajo incluyó la creación de tablas dinámicas,
-                segmentación por zona geográfica y año, y el diseño de un panel visual para facilitar la lectura de
-                la información.
-            </p>
-            <div class="modal-gallery">
-                <figure>
-                    <figcaption>
-                        Vista principal del dashboard
-                    </figcaption>
-                    <img src="images/Excel1.png" alt="Vista principal del dashboard" loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Primer filtro aplicado, mostrando datos segmentados de Amazon
-                    </figcaption>
-                    <img src="images/Excel2.png" alt="Filtro activado Amazon" loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Filtros adicionales por zona geográfica en USA y por año
-                    </figcaption>
-                    <img src="images/Excel3.png" alt="Filtro zona USA y año" loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Tablas dinámicas utilizadas como base para la creación del dashboard
-                    </figcaption>
-                    <img src="images/Excel4.png" alt="Pivot Tables" loading="lazy">
-                </figure>
-
-                <figure>
-                    <figcaption>
-                        Conjunto de datos inicial en excel limpios y analizados
-                    </figcaption>
-                    <img src="images/Excel5.png" alt="Vista general de datos" loading="lazy">
-                </figure>
-            </div>
-            <div class="modal-actions">
-                <a class="btn ghost" href="files/CocaCola.xlsx" download>Descargar archivo</a>
-            </div>
-        </div>
-    </div>
-
+    </dialog>
     <script>
-        // Modal logic
-        const cards = document.querySelectorAll('.project-card');
-        const modals = document.querySelectorAll('.modal');
-
-        cards.forEach(card => {
-            card.addEventListener('click', () => {
-                const id = card.getAttribute('data-modal');
-                const modal = document.getElementById(id);
-                if (modal) {
-                    modal.classList.add('open');
-                    modal.setAttribute('aria-hidden', 'false');
-                    document.body.classList.add('no-scroll');
-                }
-            });
-        });
-
-        modals.forEach(m => {
-            m.addEventListener('click', (e) => {
-                if (e.target.classList.contains('modal') || e.target.classList.contains('modal-close')) {
-                    m.classList.remove('open');
-                    m.setAttribute('aria-hidden', 'true');
-                    document.body.classList.remove('no-scroll');
-                }
-            });
-        });
-
-        // Tabs (Filtering Logic)
-        const filterBtns = document.querySelectorAll('.projects-tabs .tab');
-        const projectCards = document.querySelectorAll('.project-card');
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Remove active class from all buttons
-                filterBtns.forEach(b => b.classList.remove('active'));
-                // Add active class to clicked button
-                btn.classList.add('active');
-
-                const filterValue = btn.getAttribute('data-filter');
-
-                projectCards.forEach(card => {
-                    if (filterValue === 'all') {
-                        card.style.display = 'block';
-                    } else {
-                        const categories = card.getAttribute('data-category');
-                        if (categories && categories.includes(filterValue)) {
-                            card.style.display = 'block';
-                        } else {
-                            card.style.display = 'none';
-                        }
-                    }
-                });
-            });
-        });
+        // Activar exclusivamente en local para revisar las capturas finales. Antes de publicar,
+        // verificar autorización y que todas las imágenes y proporciones sean no confidenciales.
+        const CALCONUT_PREVIEW = ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname);
+        if (CALCONUT_PREVIEW) { document.querySelector('#experienceGallery').hidden = false; document.querySelector('#privacyNote').hidden = false; }
+        const eq = 'images/EquiMap/';
+        const gh = 'https://github.com/AlvaroMF02/';
+        const cal = 'images/Calconut/';
+        const projects = [
+            { id: 'churn', title: 'Bank Churn Prediction', description: 'Análisis del abandono de clientes bancarios.', categories: ['Python', 'Power BI', 'Machine Learning'], tags: ['Python', 'Power BI', 'Machine Learning'], image: 'images/bank-churn-PB-Bussiness-Insights.png', repo: 'Proyecto-Master-DataScience-Evolve-AlvaroMartinez', detail: 'Análisis exploratorio, preparación de variables y comparación de modelos para detectar clientes con riesgo de abandono. Visualización de resultados y métricas en Power BI.', gallery: [['images/bank-churn-PB-Bussiness-Insights.png', 'Business insights'], ['images/bank-churn-Pyth-Correl-Matrix.png', 'Matriz de correlación'], ['images/bank-churn-PB-ML-Models.png', 'Comparación de modelos'], ['images/bank-churn-Pyth-Features-importance.png', 'Importancia de variables']] },
+            { id: 'strike', title: 'StrikeWatch', description: 'Monitorización de rayos en tiempo real.', categories: ['Python', 'Power BI', 'SQL'], tags: ['Python', 'MySQL', 'Power BI'], image: 'images/Strikewatch1.png', repo: 'StrikeWatch', download: 'files/strikewatch.pbix', detail: 'Captura de datos de rayos mediante WebSocket público, procesamiento asíncrono con Python, almacenamiento en MySQL y visualización de eventos y estaciones en Power BI.', gallery: [['images/Strikewatch1.png', 'Vista principal'], ['images/Strikewatch2.png', 'Análisis de una zona'], ['images/Strikewatch3.png', 'Detalle de un evento']] },
+            { id: 'aire', title: 'AireVis', description: 'Análisis de contaminación y polen durante 2024.', categories: ['Python', 'Power BI'], tags: ['Python', 'Power BI', 'API'], image: 'images/airevis1.png', repo: 'AireVis-VVA', download: 'files/airevis.pbix', detail: 'Obtención de datos de CAMS/ECMWF, limpieza con Pandas y análisis de contaminantes y polen mediante filtros temporales y gráficos de Power BI.', gallery: [['images/airevis1.png', 'Vista general'], ['images/airevis2.png', 'Filtro temporal'], ['images/airevis3.png', 'Análisis de polen']] },
+            { id: 'retail', title: 'Retail Dashboard', description: 'Análisis de ventas y visualización en Excel.', categories: ['Excel'], tags: ['Excel', 'ETL'], image: 'images/Excel1.png', download: 'files/CocaCola.xlsx', detail: 'Dashboard de ventas con tablas dinámicas, segmentación geográfica y temporal, limpieza y visualización en Excel.', gallery: [1, 2, 3, 4, 5].map(n => ['images/Excel' + n + '.png', 'Vista ' + n]) },
+            { id: 'car', title: 'PredictCar', description: 'Estimación de precios de vehículos.', categories: ['Python', 'Machine Learning'], tags: ['Python', 'Flask', 'Scikit-learn'], image: 'images/predictCar-principal.jpg', repo: 'PredictCar', detail: 'Trabajo de fin de máster de IA y Big Data. Comparación de modelos de regresión, preparación de datos y desarrollo de una aplicación web con Flask para estimar precios de vehículos.', gallery: [['images/predictCar-principal.jpg', 'Interfaz principal'], ['images/predictCar-salida.jpg', 'Resultado de la estimación'], ['images/predictCar-detalles.jpg', 'Análisis complementario']] }
+        ];
+        const tags = items => '<div class="tags">' + items.map(t => `<span>${t}</span>`).join('') + '</div>';
+        const gallery = items => '<div class="modal-gallery">' + items.map(([src, caption]) => `<figure><img src="${src}" alt="${caption}" loading="lazy"><figcaption>${caption}</figcaption></figure>`).join('') + '</div>';
+        const actions = p => `<div class="actions">${p.repo ? `<a class="btn primary" href="${gh + p.repo}" target="_blank" rel="noopener">Ver en GitHub ↗</a>` : ''}${p.download ? `<a class="btn" href="${p.download}" download>Descargar archivo</a>` : ''}</div>`;
+        document.querySelector('#projectGrid').innerHTML = projects.map(p => `<article class="card project small-project" data-categories="${p.categories.join('|')}"><button type="button" class="project-preview" data-open="${p.id}" aria-label="Ver ${p.title}"><img src="${p.image}" alt="Vista de ${p.title}" loading="lazy"></button><div class="project-body"><h3>${p.title}</h3><p>${p.description}</p>${tags(p.tags)}<button class="text-button" data-open="${p.id}">Ver proyecto →</button></div></article>`).join('');
+        const calProjects = { compras: { title: 'Compras y proveedores', detail: 'Análisis de compras, productos y evolución temporal, con filtros para facilitar la consulta de información.', gallery: [[cal + 'Compras-KG_1.png', 'Vista de comprador']] }, proveedor: { title: 'Perfil de proveedor', detail: 'Consulta de indicadores de calidad, incidencias y cumplimiento. El diseño se reorganizó a partir del feedback de los usuarios.', gallery: [[cal + 'Compras-KG_4.png', 'Perfil de proveedor']] }, empleado: { title: 'Viaje del empleado', detail: 'Desarrollo desde cero de un modelo analítico para seguir distintas etapas de la experiencia del empleado. Datos procedentes de Microsoft Forms, SharePoint y Excel, transformados mediante Power Query.', gallery: [[cal + 'ViajeEmpleado_3.png', 'Vista general'], [cal + 'ViajeEmpleado_1.png', 'Vista de responsables']] } };
+        const eqTabs = { general: () => `<p>EquiMap facilita la consulta e interpretación de estadísticas oficiales de hechos de odio registrados. Incluye mapas interactivos, filtros, indicadores, comparador territorial, contexto político y recursos documentales.</p>${gallery([[eq + 'inicio.png', 'Pantalla principal'], [eq + 'comparador.png', 'Comparador territorial'], [eq + 'contexto_politico.png', 'Contexto político: coincidencia temporal no implica causalidad'], [eq + 'contexto_recursos.png', 'Contexto y recursos']])}`, datos: () => `<p>Fuentes principales: Ministerio del Interior, INE e IGN/CNIG. Se recuperan 26 archivos CSV originales y se utilizan 18 en el pipeline actual.</p><div class="pipeline"><span>Fuentes oficiales</span><b>↓</b><span>Raw · Descarga y SHA-256</span><b>↓</b><span>Silver · Limpieza y validación</span><b>↓</b><span>Gold · Agregaciones e indicadores</span><b>↓</b><span>Streamlit · Visualización</span></div><p>El proyecto utiliza código modular, dependencias versionadas y validaciones de datos. Los tests automatizados y GitHub Actions quedan pendientes según el README.</p>`, ml: () => `<p>Random Forest Regressor con validación cronológica. Evaluación sobre los datos reservados de 2025.</p><div class="metric-grid"><div><small>MAE baseline</small><strong>6,368</strong></div><div><small>MAE Random Forest</small><strong>5,737</strong></div><div><small>Reducción del MAE</small><strong>9,91 %</strong></div></div><p>El modelo mejora el error individual en 9 de 19 territorios. Las estimaciones de 2026 son experimentales, no estadísticas oficiales; no cuentan con intervalos calibrados de incertidumbre.</p>${gallery([[eq + 'prediccion_2026.png', 'Estimaciones experimentales de 2026']])}` };
+        const dialog = document.querySelector('#detailDialog'), title = document.querySelector('#dialogTitle'), body = document.querySelector('#dialogBody'); let previousFocus;
+        function openDetail(id) { previousFocus = document.activeElement; dialog.classList.toggle('calconut-dialog', Object.hasOwn(calProjects, id)); if (id === 'equimap') { title.textContent = 'EquiMap · TFM 2026'; body.innerHTML = '<div class="dialog-tabs" aria-label="Apartados de EquiMap"><button class="filter active" data-eq="general" aria-pressed="true">General</button><button class="filter" data-eq="datos" aria-pressed="false">Datos</button><button class="filter" data-eq="ml" aria-pressed="false">Predicción</button></div><div id="eqContent">' + eqTabs.general() + '</div>' + actions({ repo: 'Equimap' }); } else { const p = projects.find(p => p.id === id) || (CALCONUT_PREVIEW ? calProjects[id] : null); if (!p) return; title.textContent = p.title; body.innerHTML = `<p>${p.detail}</p>${gallery(p.gallery)}${actions(p)}`; } dialog.showModal(); document.body.classList.add('no-scroll'); dialog.querySelector('.close').focus(); }
+        document.addEventListener('click', e => { const open = e.target.closest('[data-open]'); if (open) openDetail(open.dataset.open); const tab = e.target.closest('[data-eq]'); if (tab) { dialog.querySelectorAll('[data-eq]').forEach(b => { b.classList.toggle('active', b === tab); b.setAttribute('aria-pressed', String(b === tab)); }); document.querySelector('#eqContent').innerHTML = eqTabs[tab.dataset.eq](); } });
+        dialog.querySelector('.close').addEventListener('click', () => dialog.close()); dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); }); dialog.addEventListener('close', () => { document.body.classList.remove('no-scroll'); previousFocus?.focus(); });
+        document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => { document.querySelectorAll('[data-filter]').forEach(b => { b.classList.toggle('active', b === button); b.setAttribute('aria-pressed', String(b === button)); }); document.querySelectorAll('.project').forEach(card => { card.hidden = button.dataset.filter !== 'all' && !card.dataset.categories.split('|').includes(button.dataset.filter); }); }));
     </script>
 </body>
 
